@@ -1,0 +1,22 @@
+{
+  "title": "Tom Clancy's Splinter Cell: Blacklist",
+  "title_id": "555308B6",
+  "version": "0.0.0.5",
+  "discs": {
+    "1": {
+      "media_id": "054F5A57",
+      "executables": {
+        "default.xex": "a06d1abff7d0e2ccde6ce7205a54149927fd30e3d71553d10cda18d6ca745344"
+      }
+    },
+    "2": {
+      "media_id": "5E86F600",
+      "executables": {
+        "default.xex": "1240ae38fe6b419ad64b4fa3bdf67778f33f4801edf8a39f66dc330b42643304"
+      },
+      "required_files": {
+        "content/0000000000000000/555308b6/00000002/ee6ad050002b5eeb981b7e5a0f7f7b6f90f85b8855": 3032883200
+      }
+    }
+  }
+}
